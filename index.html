@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Flick | Slice Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">✦</span><div><h1>FRUIT FLICK</h1><p>THE JUICY SLICE ARCADE</p></div></div>
+      <div class="stats" aria-live="polite">
+        <div class="stat"><span>SCORE</span><strong id="score">0</strong></div>
+        <div class="stat"><span>TIME</span><strong id="timer">60</strong></div>
+        <div class="stat"><span>MISSED</span><strong id="misses">0 / 5</strong></div>
+      </div>
+    </header>
+    <section class="arena-wrap" aria-label="Fruit slicing game">
+      <canvas id="game" aria-label="Hold the mouse button and drag across fruit. Avoid black bombs."></canvas>
+      <div class="arena-top">
+        <span id="status" class="status" aria-live="polite">READY</span>
+        <span id="combo" class="combo" aria-live="polite"></span>
+        <button id="soundButton" class="small-button" type="button" aria-pressed="false">🔊 SOUND ON</button>
+        <button id="pauseButton" class="small-button" type="button" disabled>Ⅱ PAUSE</button>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <div class="panel-emoji" aria-hidden="true">🍉 🍊 💣</div>
+          <h2 id="overlayTitle">Ready to slice?</h2>
+          <p id="overlayText">Drag through fruit for points and swipe combos.<br>Avoid bombs! You have 60 seconds and 5 misses.</p>
+          <button id="startButton" class="primary-button" type="button">START SLICING →</button>
+          <div class="panel-note">Fruit +10 · Extra fruit in one swipe +5, +10, +15…</div>
+        </div>
+      </div>
+      <div class="arena-label" aria-hidden="true">SLICE ZONE <span>✳</span></div>
+    </section>
+    <footer class="footer">
+      <div><span class="hint-icon">↗</span> <strong>HOW TO PLAY</strong> Hold and drag to slice. Avoid bombs!</div>
+      <div><kbd>SPACE</kbd> Start / Restart <span class="divider">•</span> <kbd>ESC</kbd> Pause / Resume</div>
+    </footer>
+  </main>
+</body>
+</html>
